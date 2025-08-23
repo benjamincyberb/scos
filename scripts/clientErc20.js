@@ -1,10 +1,7 @@
 const { readArtifactAbi } = require('./libraries/utils.js');
-let { ERC20_TOKEN, ERC20_TAAPL } = process.env;
+let { ERC20_TOKEN, ERC20_TAAPL, VAULT} = process.env;
 console.log("ERC20_TOKEN___", ERC20_TOKEN, ERC20_TAAPL);
-//let DIAMOND_ADDRESS = ERC20_TOKEN;
-let DIAMOND_ADDRESS = ERC20_TAAPL;
-
-// nusd: 0xc54E9A7D35a9a8101af66108755a4b216C198a7E
+let DIAMOND_ADDRESS = ERC20_TOKEN;
 
 async function main() {
   const signer = (await ethers.getSigners())[0];
@@ -12,6 +9,7 @@ async function main() {
   const inquirer = (await import('inquirer')).default;
 
   const tokenDistributorAbi = await readArtifactAbi('NUSD');
+  const vaultAbi = await readArtifactAbi('Vault');
   
   const countFunctions = (abi) => abi.filter((item) => item.type === 'function').length;
 

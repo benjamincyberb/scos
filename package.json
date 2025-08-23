@@ -6,7 +6,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "deployScos:reddio": "source .reddio.env && npx hardhat run scripts/deployScos.js --network reddio && unset ADMIN_ADMIN_PRIVATE_KEY && unset RPC_PROVIDER unset USER_PRIVATE_KEY",
     "deployStockVaule:reddio": "source .reddio.env && npx hardhat run scripts/deployStockVaule.js --network reddio && unset ADMIN_ADMIN_PRIVATE_KEY && unset RPC_PROVIDER unset USER_PRIVATE_KEY",
-    "clientErc20:reddio": "source .reddio.env && npx hardhat run scripts/clientErc20.js --network reddio && unset ADMIN_ADMIN_PRIVATE_KEY && unset RPC_PROVIDER unset USER_PRIVATE_KEY"
+    "clientErc20:reddio": "source .reddio.env && npx hardhat run scripts/clientErc20.js --network reddio && unset ADMIN_ADMIN_PRIVATE_KEY && unset RPC_PROVIDER unset USER_PRIVATE_KEY",
+    "clientErc20TAAPL:reddio": "source .reddio.env && npx hardhat run scripts/clientErc20TAAPL.js --network reddio && unset ADMIN_ADMIN_PRIVATE_KEY && unset RPC_PROVIDER unset USER_PRIVATE_KEY",
+    "clientVault:reddio": "source .reddio.env && npx hardhat run scripts/clientVault.js --network reddio && unset ADMIN_ADMIN_PRIVATE_KEY && unset RPC_PROVIDER unset USER_PRIVATE_KEY"
   },
   "keywords": [],
   "author": "",
