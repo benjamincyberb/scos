@@ -7,9 +7,12 @@ async function deployTokenContract() {
     };
   
     let tokenContract;
-    const TokenContractAddress = await ethers.getContractFactory('Apple');
+    const TokenContractAddress = await ethers.getContractFactory('tAAPL');
     
-    tokenContract = await TokenContractAddress.deploy(deployGasParams);
+    tokenContract = await TokenContractAddress.deploy(
+      "0x36a15F8d63742eAAbF9EBb32a8551Db13d6A3167",
+      deployGasParams
+    );
     console.log('tokenContract:', tokenContract.deploymentTransaction().hash);
     await tokenContract.waitForDeployment();
     console.log(`tokenContract deployed: ${tokenContract.target}`);

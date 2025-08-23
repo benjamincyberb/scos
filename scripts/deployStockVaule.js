@@ -7,11 +7,12 @@ async function deployTokenContract() {
     };
   
     let tokenContract;
-    const TokenContractAddress = await ethers.getContractFactory('StockVault');
+    const TokenContractAddress = await ethers.getContractFactory('Vault');
     
     tokenContract = await TokenContractAddress.deploy(
-       "0x36a15f8d63742eaabf9ebb32a8551db13d6a3167",
-        deployGasParams
+      "0xAcC564D527307e8a3d82E33Ff1e2d5C63B8A5ab5",
+      "0x36a15F8d63742eAAbF9EBb32a8551Db13d6A3167",
+      deployGasParams
     );
     console.log('tokenContract:', tokenContract.deploymentTransaction().hash);
     await tokenContract.waitForDeployment();
@@ -29,6 +30,6 @@ async function deployTokenContract() {
         process.exit(1);
       });
   }
-  
+  // 0xbe9B0f9eC92c39205862d76F97f01eC021ceD7Fc
   exports.deployTokenContract = deployTokenContract;
   
