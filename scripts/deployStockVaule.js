@@ -10,7 +10,7 @@ async function deployTokenContract() {
     const TokenContractAddress = await ethers.getContractFactory('Vault');
     
     tokenContract = await TokenContractAddress.deploy(
-      "0xAcC564D527307e8a3d82E33Ff1e2d5C63B8A5ab5",
+      "0xfa71365Cbd1a549637d713DC37743d086f1A561c",
       "0x36a15F8d63742eAAbF9EBb32a8551Db13d6A3167",
       deployGasParams
     );

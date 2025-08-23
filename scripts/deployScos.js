@@ -7,7 +7,7 @@ async function deployTokenContract() {
     };
   
     let tokenContract;
-    const TokenContractAddress = await ethers.getContractFactory('tAAPL');
+    const TokenContractAddress = await ethers.getContractFactory('NUSD');
     
     tokenContract = await TokenContractAddress.deploy(
       "0x36a15F8d63742eAAbF9EBb32a8551Db13d6A3167",
